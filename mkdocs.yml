@@ -82,6 +82,8 @@ nav:
               - I2C: architecture/components/i2c.md
               - SPI: architecture/components/spi.md
               - Serial (UART): architecture/components/uart.md
+          - Component Examples:
+              - BM8563 I2C RTC: architecture/components/bm8563.md
           - Automations: architecture/components/automations.md
           - Advanced Topics: architecture/components/advanced.md
       - API:
